@@ -1,0 +1,51 @@
+{
+  "name": "@djong/logger",
+  "version": "0.1.0",
+  "description": "Zero-dependency structured logger with automatic secret and PII redaction for Node.js 22+",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahabatservice/djong-logger.git"
+  },
+  "homepage": "https://github.com/sahabatservice/djong-logger#readme",
+  "bugs": {
+    "url": "https://github.com/sahabatservice/djong-logger/issues"
+  },
+  "keywords": [
+    "logger",
+    "logging",
+    "structured-logging",
+    "redaction",
+    "security",
+    "zero-dependency",
+    "ndjson",
+    "nodejs"
+  ],
+  "author": "sahabatservice <sahabatservice@gmail.com>",
+  "license": "MIT",
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
