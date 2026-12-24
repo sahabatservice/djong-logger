@@ -1,6 +1,6 @@
 {
   "name": "@djong/logger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency structured logger with automatic secret and PII redaction for Node.js 22+",
   "type": "module",
   "main": "./src/index.js",
